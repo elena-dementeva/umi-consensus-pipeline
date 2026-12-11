@@ -1,0 +1,15 @@
+name: umi_env
+channels:
+  - nodefaults
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10,<3.13
+  - fgbio>=2.1
+  - bwa>=0.7.17
+  - samtools>=1.17
+  - bcftools>=1.17
+  - htslib>=1.17
+  - numpy
+  - pandas
+  - matplotlib
